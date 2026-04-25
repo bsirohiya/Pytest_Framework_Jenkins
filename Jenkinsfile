@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        PYTHON_PATH  = 'C:\Users\BHAVIK\AppData\Local\Microsoft\WindowsApps\python.exe'
+        PYTHON_PATH  = 'C:\\Users\\BHAVIK\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe'
         VENV_DIR     = '.venv'
         REPORTS_DIR  = 'reports'
         TEST_DIR     = 'tests'
